@@ -1,0 +1,19 @@
+Accuracy: 0.8338
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    negative     0.9228    0.5203    0.6654      1332
+     neutral     0.0000    0.0000    0.0000         0
+    positive     0.8291    0.9736    0.8955      2989
+
+    accuracy                         0.8338      4321
+   macro avg     0.5839    0.4979    0.5203      4321
+weighted avg     0.8579    0.8338    0.8246      4321
+
+
+Crosstab (True x Pred):
+sentiment    negative  neutral  positive
+class_label                             
+negative          693       39       600
+positive           58       21      2910

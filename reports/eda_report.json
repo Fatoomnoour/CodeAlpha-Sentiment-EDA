@@ -1,0 +1,50 @@
+{
+  "overview": {
+    "shape": [
+      4321,
+      2
+    ],
+    "columns": [
+      "review",
+      "class"
+    ],
+    "dtypes": {
+      "review": "object",
+      "class": "int64"
+    },
+    "null_counts": {
+      "review": 0,
+      "class": 0
+    },
+    "numeric_describe": {
+      "class": {
+        "count": 4321.0,
+        "mean": 0.692,
+        "std": 0.462,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 1.0,
+        "75%": 1.0,
+        "max": 1.0
+      }
+    },
+    "categorical_describe": {
+      "review": {
+        "count": 4321,
+        "unique": 4148,
+        "top": "\n",
+        "freq": 3
+      }
+    }
+  },
+  "outliers_iqr": {
+    "class": {
+      "q1": 0.0,
+      "q3": 1.0,
+      "iqr": 1.0,
+      "lower_bound": -1.5,
+      "upper_bound": 2.5,
+      "outliers_count": 0
+    }
+  }
+}

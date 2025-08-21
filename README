@@ -1,0 +1,8 @@
+@"
+# EDA + Visualization + Sentiment (CodeAlpha)
+- Run pipeline: `python run.py`
+- EDA report: `reports/eda_report.json`
+- Figures: `reports/figures/`
+- Sentiment results: `data/processed/sentiment_results.csv`
+- Eval: `python evaluate_sentiment.py` → `reports/eval_report.txt`, `reports/figures/confusion_matrix.png`
+"@ | Set-Content -Encoding UTF8 README.md

@@ -1,0 +1,9 @@
+dataset_path: data/raw/TestReviews.csv
+text_column: review          # ده عمود النصوص
+id_column:                   # مفيش عندك عمود ID، ممكن تسيبه فاضي
+category_column:             # مفيش عندك عمود فئات، سيبه فاضي
+numeric_columns: [class]     # العمود class رقمي (labels)، نقدر نعتبره عمود عددي للتحليل
+top_k_categories: 10
+
+output_dir: reports
+figures_dir: reports/figures
